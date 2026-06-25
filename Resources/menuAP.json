@@ -1,0 +1,63 @@
+[
+	{
+		"name": "Food",
+        "id": "3D97FAB4-50AC-40FC-9BF0-3F46BB6A92F5",
+		"items": [
+			{
+                "id": "D44AAEBC-BF4F-42CD-8C37-0FEF772A5B69",
+				"name": "Turkey-Chipotle-Club",
+				"photoCredit": "Bing AI",
+				"price": 15,
+				"restrictions": ["D", "G"],
+                "description": "Join the Chipotle Turkey Club: the sandwich that fuses the smokiness of turkey with the spicy kick of chipotle. Every bite is a feast of intense flavors - a lunch that makes your day the main event!"
+			},
+			{
+                "id": "AB7E38EA-05A7-426A-AFF3-B3A32B3E86BF",
+				"name": "Chocolate Bar",
+				"photoCredit": "Bing AI",
+				"price": 20,
+				"restrictions": ["D", "V"],
+                "description": "Immerse yourself in indulgence with our Artisan Chocolate Bar: a journey to cocoa heaven where every bit is an explosion of pleasure on your palate. With a gravity-defying smoothness and a blend of flavors that are like a symphony of sweetness, this bar is the star of the show in the theater of cravings. Imagine a ballet of cocoa and nuts that transports you to a world where chocolate is the currency of happiness - a delicious journey that elevates the art of chocolate to a heavenly level!"
+			},
+			{
+                "id": "758ABBE3-F338-4F7C-BAC7-8D61BC1FB329",
+				"name": "Banana Nut Muffin",
+				"photoCredit": "Bing AI",
+				"price": 2,
+				"restrictions": ["N", "V"],
+				"description": "Enjoy our Banana Nut Muffin: a fluffy explosion of flavor where the sweetness of the banana meets the crunchiness of the walnuts. Each bite is a journey to morning bliss, where the softness and crunchiness make an unforgettable duo - a pleasure for your taste buds in every bite!"
+			}
+
+		]
+	},
+	{
+		"name": "Drinks",
+        "id": "CE3C67F9-79E3-46E3-B134-362A52ABFE3C",
+		"items": [
+			{
+                "id": "A4D89AF9-190E-4409-B924-AABD13DBB6A4",
+				"name": "Matcha Latte",
+				"photoCredit": "Bing AI",
+				"price": 5,
+				"restrictions": ["V"],
+				"description": "Discover the Matcha Latte, where tea and milk merge in an intense green party. It's like a romantic comedy in your cup, with flavors that make a perfect match - a zen experience in every sip!"
+			},
+			{
+                "id": "FC201614-1418-4152-9469-087B27485D13",
+				"name": "Hibiscus Iced Tea",
+				"photoCredit": "Bing AI",
+				"price": 3,
+				"restrictions": ["V"],
+                "description": "Refresh your day with our Hibiscus Iced Tea: an explosion of floral flavor and freshness in every sip. This iced tea is like a tropical party in your glass, where hibiscus and ice combine to create a refreshing dance. Imagine a wave of vibrant reds and purples that caresses your palate with a light and revitalizing touch - an icy experience that transforms every moment into a tropical getaway!"
+			},
+			{
+                "id": "58CE3F3E-74E1-4C5F-A630-986B187788B5",
+				"name": "Latte Coffee",
+				"photoCredit": "Bing AI",
+				"price": 5,
+				"restrictions": ["V"],
+				"description": "Discover the Caffe Latte at Apple Park: a unique fusion of coffee with the brand's distinctive touch, adorned with the iconic Apple logo as art on the cream. Every sip is a heavenly experience that awakens your senses - innovation has never tasted so delicious!"
+			}
+		]
+	}
+]

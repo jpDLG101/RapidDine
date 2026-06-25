@@ -1,0 +1,18 @@
+# Swift Package Manager
+.build/
+
+# Xcode
+DerivedData/
+*.xcworkspace/xcuserdata/
+*.xcuserdatad/
+*.xcuserstate
+
+# macOS
+.DS_Store
+
+# SwiftPM/Xcode generated state
+.swiftpm/xcode/
+Package.resolved
+
+# Logs
+*.log

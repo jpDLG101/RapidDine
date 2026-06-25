@@ -1,0 +1,114 @@
+[
+	{
+        "id": "EF1CC5BB-4785-4D8E-AB98-5FA4E00B6A66",
+		"name": "Meals",
+		"items": [
+			{
+                "id": "EDCD038C-036F-4C40-826F-61C88CD84DDD",
+				"name": "Flautas Ahogadas",
+				"photoCredit": "Bing AI",
+				"price": 4,
+				"restrictions": ["G", "V"],
+				"description": "Enjoy the Flautas Ahogadas: crispy, meat-filled tortillas dipped in spicy sauce. A bold dip in Mexican authenticity in every bite - a delight that awakens your senses!"
+			},
+			{
+                "id": "36A7CC40-18C1-48E5-BCD8-3B42D43BEAEE",
+				"name": "Chilaquiles",
+				"photoCredit": "Bing AI",
+				"price": 4,
+				"restrictions": ["D", "G", "V"],
+				"description": "Enjoy Chilaquiles: crispy tortillas dipped in salsa, cheese and cream. This Mexican feast is an embrace of authentic and spicy flavors. Each bite is a journey into the essence of Mexican cuisine - a chilaquiles feast that awakens your taste buds!"
+			},
+			{
+                "id": "CFB8C2DB-3478-4A10-92FA-3D2A2D5324FB",
+				"name": "Maruchan",
+				"photoCredit": "Bing AI",
+				"price": 3,
+				"restrictions": ["D", "N"],
+				"description": "Satisfy your craving with Maruchan: the instant soup that embraces you with its comforting warmth and irresistible noodles. This is your quick fix for hunger, a hug in the form of flavors that transports you to the comfort of home. Get ready for instant delight with Maruchan, the classic that always delivers!"
+			}
+		]
+	},
+	{
+		"name": "Chips",
+        "id": "3D97FAB4-50AC-40FC-9BF0-3F46BB6A92F5",
+		"items": [
+			{
+                "id": "D44AAEBC-BF4F-42CD-8C37-0FEF772A5B69",
+				"name": "Sabritas Originales",
+				"photoCredit": "Bing AI",
+				"price": 2,
+				"restrictions": ["D", "G"],
+                "description": "Relive the nostalgia with Sabritas Originales: the perfect crunch that's been the company forever. These chips are slates of flavor, little masterpieces of salt and addiction - a burst of nostalgia in every bite!"
+			},
+			{
+                "id": "2BAD20C5-D007-4BBE-B074-8CF0F256A42F",
+				"name": "Takis Fuego",
+				"photoCredit": "Bing AI",
+				"price": 2,
+				"restrictions": ["D", "G", "V"],
+				"description": "Spark up the fire with Takis Fuego: intense snacks that challenge your taste buds with their bold, spicy flavor. These corn rolls are like a party in your mouth, an experience that ignites the fun in your cravings. Get ready for the spark of spicy flavor!"
+			}
+		]
+	},
+	{
+		"name": "Candies",
+        "id": "1C89DAFD-7653-4EF2-BF20-C51A159BAC43",
+		"items": [
+			{
+                "id": "AB7E38EA-05A7-426A-AFF3-B3A32B3E86BF",
+				"name": "Bigote",
+				"photoCredit": "Bing AI",
+				"price": 3,
+				"restrictions": ["D", "V"],
+                "description": "Discover Tia Rosa's Mustache: a chocolate-filled bread that embraces you with its softness and delights with its melted heart. Every bite is a direct trip to chocolaty pleasure - a smile in every bite!"
+			},
+			{
+                "id": "758ABBE3-F338-4F7C-BAC7-8D61BC1FB329",
+				"name": "Kinder Bueno",
+				"photoCredit": "Bing AI",
+				"price": 3,
+				"restrictions": ["N", "V"],
+				"description": "Enjoy Kinder Bueno: a crunchy chocolate and hazelnut delight in every bite. This filled wafer is a direct trip to happiness - an explosion of flavors that will leave you wanting more!"
+			}
+		]
+	},
+	{
+		"name": "Drinks",
+        "id": "CE3C67F9-79E3-46E3-B134-362A52ABFE3C",
+		"items": [
+			{
+                "id": "A4D89AF9-190E-4409-B924-AABD13DBB6A4",
+				"name": "Mango Boing",
+				"photoCredit": "Bing AI",
+				"price": 2,
+				"restrictions": ["V"],
+				"description": "Meet Mango Boing – the ultimate tropical rave for your taste buds. How did we do it? Maybe we whispered sweet nothings to mangos or threw a fruity fiesta in the bottle. It's like a flavor explosion where mangos are the dancing queens. Sip into the VIP party of tropical delight!"
+			},
+			{
+                "id": "FC201614-1418-4152-9469-087B27485D13",
+				"name": "Water",
+				"photoCredit": "Bing AI",
+				"price": 2,
+				"restrictions": ["V"],
+                "description": "Introducing Water – the original thirst quencher. No frills, no acrobatics, just pure hydration. It's like nature's own refresh button. Dive into the simplicity, where every sip says, 'Ahh, that's better."
+			},
+			{
+                "id": "58CE3F3E-74E1-4C5F-A630-986B187788B5",
+				"name": "Coffee",
+				"photoCredit": "Bing AI",
+				"price": 2,
+				"restrictions": ["V"],
+				"description": "Say hello to Coffee – the ultimate morning maestro. It's not just a beverage; it's a liquid hug for your brain. Did we brew magic beans? Well, it certainly feels that way. Sip into the bold symphony of roasted perfection, where every drop is a wake-up call to flavor town. Mornings just found their rhythm."
+			},
+			{
+                "id": "71B872F2-3B5D-46D0-9D98-E696B4AE30E4",
+				"name": "Coke",
+				"photoCredit": "Bing AI",
+				"price": 2,
+				"restrictions": ["D", "V"],
+				"description": "Behold, the elixir of effervescence – Coke. It's like a liquid symphony of bubbles and caramel notes, a dance party for your taste buds. Did we bottle happiness? Well, it's the closest thing to a fizzy, cola-fueled celebration. Pop open a can and let the soda serenade begin!"
+			}
+		]
+	}
+]

@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:RapidDine.swiftpm}",
+            "name": "Debug AppModule",
+            "target": "AppModule",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug AppModule"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:RapidDine.swiftpm}",
+            "name": "Release AppModule",
+            "target": "AppModule",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release AppModule"
+        }
+    ]
+}
